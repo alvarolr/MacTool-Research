@@ -1,0 +1,13 @@
+Hash,Devs intersection,Conflicted files,Conflicted files caused by same dev,Null files,Conflicted files caused by same dev / Conflicted files
+f5a2ff88cfa2aed144153a3aed983f7ad3760473,1,1,0,0,0.0,train.py,Glenn Jocher,Yonghye Kwon;
+f28c2647d4f486fa6569af81cf7577b0a2d9c325,2,1,1,0,1.0,
+dd8314dd948a320a30ec5cbdebeb81a16e431440,1,1,1,0,1.0,
+033cd2b4bd512a3b40af2333e8f6858b536fa67a,2,3,3,0,1.0,
+a5b62b48a76209998b69c9e4018b6944d1ddbbd0,1,1,1,0,1.0,
+684816b79a2ca868fa2c17cb67b0976cb0614a50,1,2,1,0,0.5,utils/general.py,Glenn Jocher,Kalen Michael;
+56badd9510bdf945b99a93e8415e4b9d1626ef28,1,2,1,0,0.5,models/yolo.py,Glenn Jocher,jylink;
+69d46fd2cd1fed45caecebbfc82a1b6eeead3bcf,1,1,0,0,0.0,requirements.txt,Jirka,Glenn Jocher;
+c494a1112881db202ef32c47c56461e059c0b670,0,1,0,0,0.0,
+dc5e18390a527fa6d08f0ecd420b5393001b42bb,1,1,1,0,1.0,
+f517ba81c74b9041d90161a7142c776627bc7f34,0,1,0,0,0.0,
+e18e6811dc5ad0a20ac0bf01bd0dc9da2d1a1560,0,3,0,0,0.0,

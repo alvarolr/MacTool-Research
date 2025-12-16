@@ -1,0 +1,9 @@
+https://github.com/ipython/ipython.git
+https://github.com/ansible/ansible.git
+https://github.com/pandas-dev/pandas.git
+https://github.com/bokeh/bokeh.git
+https://github.com/explosion/spaCy.git
+https://github.com/getsentry/sentry.git
+https://github.com/certbot/certbot.git
+https://github.com/Pylons/pyramid.git
+https://github.com/scikit-learn/scikit-learn.git
