@@ -1,0 +1,93 @@
+Hash,Devs intersection,Conflicted files,Conflicted files caused by same dev,Null files,Conflicted files caused by same dev / Conflicted files
+823034c414334cf704243514ac75b4e8f613fa81,0,2,0,0,0.0,
+0b49ce3893fbc01123c64f78269c8b95a22be450,2,1,0,0,0.0,IPython/core/guarded_eval.py,Darshan808,M Bussonnier;
+8825338caabff9d7d5e0be575756018425f2041b,0,1,0,0,0.0,
+e954f62ca5167b4b910aa462ed4710ab8daef1a9,2,2,0,0,0.0,IPython/core/guarded_eval.py,Darshan808,Michał Krassowski;tests/test_completer.py,Darshan808,Michał Krassowski;
+539af705265ff7a20e7db959b593ae299e6ca125,0,1,0,0,0.0,
+5da7140f5991bddc8fab1fc7b9f9dfcfad5b88e8,2,1,1,0,1.0,
+479eba01333b341f55cb78865121bf9f7ce1adad,0,1,0,0,0.0,
+2b77b917b3939c5533360e411cfda5abd198c572,1,1,0,0,0.0,IPython/core/interactiveshell.py,Stephen Macke,M Bussonnier;
+79c9bc87ddbd3ee33bce2ca3e826b48536b2bdfa,2,1,0,0,0.0,IPython/core/tests/test_magic.py,krassowski,M Bussonnier;
+38dd7ad19ffddee9b596d57ca78821dfc43b4c50,2,1,1,0,1.0,
+b7cc43d267f7f4542f0f9c782b2bb1bbc3cec78c,0,1,0,0,0.0,
+8225d787b06f2031bf729d0adbb489bbff43daa4,2,1,0,0,0.0,IPython/core/debugger.py,Matthias Bussonnier,M Bussonnier;
+88889c16fda75a8ad3979c68157608f84d65aa94,1,1,0,0,0.0,docs/requirements.txt,krassowski,Matthias Bussonnier;
+a09e5776a92805ef7b8efb3dd1caeaab4a0d8b71,0,1,0,0,0.0,
+aaf09dd1c17acf531982980be03bcd98eac95fb6,0,1,0,0,0.0,
+4403225ecb48bcadb586af04cc4d96ad67c1b4ca,0,1,0,0,0.0,
+21ac5592cd975885a655a3491505cfc82fa848bf,0,1,0,0,0.0,
+df3dfa490757c682ef586e0d18f3a3cc179d3263,1,1,1,0,1.0,
+0f127776bf967fdf5d80015778837b11efa02556,1,1,0,0,0.0,IPython/terminal/shortcuts.py,Matthias Bussonnier,meeseeksdev[bot];
+7ad2173869a34dd43c177052d30fad1a0f35ee63,1,1,0,0,0.0,IPython/utils/tokenize2.py,Thomas Kluyver,Kyle Kelley;
+1ae28d281c51efe7c74ab0d99093075b0fee1bbd,1,1,0,0,0.0,IPython/terminal/shortcuts.py,Thomas Kluyver,Min RK;
+1941e97a9641b70d98e3c4ebec8b40f32bdc2dc8,1,1,1,0,1.0,
+eca61c4dde9aa1ce4cf1d5087ea565bc59fb0d98,0,3,0,0,0.0,
+bab26ab30e3eff2e31b67241b81dec29486a9da4,1,1,0,0,0.0,examples/Interactive Widgets/Widget Events.ipynb,Sylvain Corlay,Matthias Bussonnier;
+905e751b31fda588b669c1a6ae8940c0fd8677db,1,2,0,0,0.0,IPython/html/widgets/tests/test_interaction.py,Gordon Ball,Jonathan Frederic;IPython/html/widgets/interaction.py,Gordon Ball,Jonathan Frederic;
+0a458d022b6cc456d19267f8b8c60b44e8ace130,0,3,0,0,0.0,
+d1de54f3229d7f06633cd9932d2a60125a55c81d,0,1,0,0,0.0,
+157df08f3696b96327671f5350ba0395430bfbf3,0,3,0,0,0.0,
+36514bb627de7303e35042447acfb4a5d1ffbb78,1,1,1,0,1.0,
+c1912cf4e17e3456a8ec94fed8fa28363594b498,1,1,1,0,1.0,
+e859739efeb080cecc50098f79a82f7e7ce06bc3,0,2,0,0,0.0,
+6819a5f18ad18c5e615410b6c4694073ec8e9cbb,0,1,0,0,0.0,
+36222080cdef7b3c9a1dfd8440271a435b6dfb22,0,1,0,0,0.0,
+d76bca5737a39d245bfd18d43a3f63168b7a343b,2,5,2,0,0.4,converters/transformers.py,Matthias BUSSONNIER,damianavila;templates/fullhtml.tpl,Matthias BUSSONNIER,damianavila;tests/ipynbref/reveal.orig_slides.html,damianavila,Matthias BUSSONNIER;
+76eaede8d785188cdf355bafeb6312f9caccb70a,0,1,0,0,0.0,
+c1e52e562dc9f75a27cf3f2ee70e70d149162f2d,0,1,0,0,0.0,
+8dc998e09b1eec984122002235d8ec2ff28c293b,0,2,0,0,0.0,
+0f9a80e11e3b7eb639bbacd227ae41d99707e8a2,1,5,0,0,0.0,nbconvert.py,Matthias BUSSONNIER,David Warde-Farley;converters/latex.py,Matthias BUSSONNIER,David Warde-Farley;tests/test_simple.py,Matthias BUSSONNIER,David Warde-Farley;converters/html.py,Matthias BUSSONNIER,David Warde-Farley;converters/python.py,Matthias BUSSONNIER,David Warde-Farley;
+d2129b7f5b0fb6b22c9af4ab0a6e7f50cd6bc55f,0,1,0,0,0.0,
+f4417849560b7c71b359e368dbc278308a3bf30c,2,1,1,0,1.0,
+2692820110e9f0d75af3c476ce62e76e16b4838a,2,1,1,0,1.0,
+caabcdad10cf06164a79fc1f5f9f243215f40def,1,1,1,0,1.0,
+a4cfe5cff269d5f0345592a95e7b12bd017e4ea9,0,1,0,0,0.0,
+fd892df5cf2ce725fc5d7f8195dd459d0bbd0640,1,1,1,0,1.0,
+d77eb2c841c69f58b1bf578cbf159d9692e2f619,0,1,0,0,0.0,
+83ed9bae00053d74f978a794500329e0e5e18a7d,1,1,1,0,1.0,
+11e30b27eb842bd8b935f958501f616a7c9c4a6c,1,1,1,0,1.0,
+9d65bd5f460c5b17750445d507cba2aa3d1a756d,0,2,0,0,0.0,
+087388fb17c8e08e4544b6a80846e3ce8f542610,0,2,0,0,0.0,
+e518f8e98f2f3cb1cb187f435a3261791d2d2ad5,0,3,0,0,0.0,
+9b98ba4e61e8b927f015d93013b14883f63e3e47,0,1,0,0,0.0,
+c7455244ccd9163f4079cff98349880262c7d534,0,1,0,0,0.0,
+5016a14f2943e5044ed87b49964820ebf7c27135,1,1,1,0,1.0,
+80d1ecb325f9e9c0c2a47003f8968733ee21d82d,0,1,0,0,0.0,
+7ecaeab501770f7ed085ee88ad6b73af2f2846f0,0,2,0,0,0.0,
+c46f948dfce115a553578dae00178c4be6c35210,0,1,0,0,0.0,
+6e4f2e29a38ad5d2d82b01c714ecb3cc11d7634e,1,1,0,0,0.0,IPython/core/blockbreaker.py,epatters,Fernando Perez;
+6080a84e81482b89fc4d4cc2d82b6557dfb32abf,1,1,0,0,0.0,setupbase.py,epatters,Fernando Perez;
+3c4bd4c6ce96be3b2af020eeb99d8c46a4d5b51b,0,1,0,0,0.0,
+535d8779006036dd307cd5b60b460c7392f74544,0,3,0,0,0.0,
+81d5b6be0ead12a630315d15120b3818357ef727,0,3,0,0,0.0,
+e432bee06acb4ea4ef695c153a4df7ebcb73022a,2,1,1,0,1.0,
+11a6689bc45d91e8667d4e711c5e4f21c72ad2a0,1,1,1,0,1.0,
+38df970bd20421a2ca0a4eca998ea4157845bbc4,1,4,0,1,0.0,IPython/ultraTB.py,Brian Granger,Fernando Perez;IPython/kernel/core/interpreter.py,Brian Granger,Fernando Perez;
+b44b6920c0c90a7edfea943d60424f0322fba486,0,1,0,0,0.0,
+8b6497f7fa7d61384d9e8cf43bc7f4554be2f215,0,2,0,0,0.0,
+f57d8b10ece992fe07efbe6e54f04cec169a13e7,0,1,0,0,0.0,
+8b463073b7d780ef874dcf1cf3fe11cb42703ec8,0,2,0,0,0.0,
+edd2e623ee5ae4ddb48ff3ec8faad4138b3ed42b,0,2,0,0,0.0,
+73f01426d77a62b75137ebd873a6be5f849d4434,0,2,0,0,0.0,
+2a3afbbd26e27557ab283a27da70b07a302bd130,0,1,0,0,0.0,
+4a54d9d33ad8944fb55cacaaf8b56abd9d1b0f14,0,3,0,0,0.0,
+d3a059eb5b9dd0d3bc79ee14222a0de63cd29625,0,2,0,0,0.0,
+a093b34b581186c71497a1f1728eeb5379ac3f96,0,2,0,0,0.0,
+d21e27340056e7ef194a55f14d9e7f3f8b4cc14a,1,1,0,0,0.0,IPython/testing/decorators.py,Fernando Perez,Jorgen Stenarson;
+2e79b980104f5bc407f292ecd2e66b4e3c1f3244,1,1,0,0,0.0,docs/source/development/development.txt,Jorgen Stenarson,laurent.dufrechou@gmail.com;
+bca2d8bf8e795e49b6b531dc0442b9f008dc97aa,1,3,0,0,0.0,docs/source/parallel/index.txt,Fernando Perez,laurent.dufrechou@gmail.com;docs/source/development/development.txt,Fernando Perez,laurent.dufrechou@gmail.com;docs/source/install/install.txt,Fernando Perez,laurent.dufrechou@gmail.com;
+9e48161326a8bddb04492244e660a1f9208e2e96,0,1,0,0,0.0,
+058a9eb340211d3638bbf2a103427bbb90d37a63,0,1,0,0,0.0,
+bdedef6a749922f14d04694e65e8045885d87736,0,1,0,0,0.0,
+27953ac1187bd2eb04ea23fb8c04b50b7ea1c7e7,0,1,0,0,0.0,
+dc02b179621796c17ec00533fb463e63651373b2,0,4,0,0,0.0,
+e69f15af3c05c830f337c3ffd085c84dfd7359aa,1,1,1,0,1.0,
+0a34966789142561ef1d4a8cca9676258383491e,1,1,1,0,1.0,
+c5dce4c7933ac79ffe694d9110c52ceb915e73ab,0,1,0,0,0.0,
+ffff22ad8bcfd1b31f0dc5e818b01408a37aa801,2,1,1,0,1.0,
+965ac5a83d8728dfc4509c1ae4671bc1542690cb,0,1,0,0,0.0,
+2bff973ca06bbb0c14e77b6ba563879b650fa687,0,1,0,0,0.0,
+f117697b8b49ecca4cdb9f5c55fb56bbfa5d3d81,0,2,0,0,0.0,
+5882f870a70849c1fb9a62b8cfba05ce40b6a8e9,2,1,0,0,0.0,IPython/Release.py,vivainio2,Ville M. Vainio;
+c34e9ca4ea79504020b57114176c77cbe8f5dcc4,1,1,1,0,1.0,
+80c54429021cfbd5b95dd649d2f93c2b178886a2,1,1,0,0,0.0,IPython/iplib.py,vivainio2,Ville M. Vainio;

@@ -1,0 +1,127 @@
+Hash,Devs intersection,Conflicted files,Conflicted files caused by same dev,Null files,Conflicted files caused by same dev / Conflicted files
+c2d58656279cd45bc9efb3388e692ce646dbc39c,0,1,0,0,0.0,
+c0c9cf644198c31aa6656929e97523d7800bc455,1,1,0,0,0.0,lib/ansible/module_utils/eos.py,Matt Davis,Toshio Kuratomi;
+cd2c140f69b5f03ff84afb110132ca36a5d5f02a,1,2,0,0,0.0,lib/ansible/playbook/play_context.py,Thomas Steinbach,Abhijit Menon-Sen;lib/ansible/plugins/connection/docker.py,Thomas Steinbach,Abhijit Menon-Sen;
+c9da48d5ba054a1cfdca2f5c6b576e98aca73213,0,1,0,0,0.0,
+5040abaaf24a3de32ac665a35e83a5348de43098,0,1,0,0,0.0,
+0e447e3f415fdf395bbb8a5634c8bf631755750f,0,2,0,0,0.0,
+4c65306e731a04aa8e16297c559fb2151e94e110,1,1,0,0,0.0,lib/ansible/inventory/__init__.py,James Cammarata,Abhijit Menon-Sen;
+3a50c08c0167be85bcb9303e22f0d609fc53ce9f,0,3,0,0,0.0,
+018ca6ddef59a086dadae1187b4f8f604b9c53cb,0,1,0,0,0.0,
+330aee33c5aec554880568fd292496d9ff21a8dd,0,1,0,0,0.0,
+7a76fcb159115fa482a008ce036f66832627a918,0,1,0,0,0.0,
+13253f9c68cfe84be3bd38528f0568d6d0880b77,1,12,0,10,0.0,packaging/debian/README.md,Toshio Kuratomi,Brian Coca;plugins/inventory/ec2.py,Toshio Kuratomi,Brian Coca;
+309bbda5c4149e2822cece09eaa2407d05573e0b,0,11,0,0,0.0,
+02b03cfdf57e86a837f52ae01c5a84a827452b79,1,12,0,12,0.0,
+ee1af1b14e761a32466e797a5581c3f08dd791a0,1,8,0,8,0.0,
+278c1e6514975db71f5b781b72afc28d4e601899,1,9,0,9,0.0,
+42b7321d4bcf919680fff96db9d8d98119fb3952,0,12,0,0,0.0,
+2f3dff95f59491383cddb3341eacc7e3406b38a9,0,1,0,0,0.0,
+b79c98e22c5ab91f344260d06f36268a7f7629e4,1,1,1,0,1.0,
+fa3676b848a3e69e43459488fb2ec2c0a3e7900d,0,1,0,0,0.0,
+c21c66c7408589606869276a546ea57e511b61df,0,3,0,0,0.0,
+d87830e1cc5be1540d80bff7fc0cfff0880c9116,0,1,0,0,0.0,
+5e240fec714a3198de6998eb23990efece5eb1c8,0,1,0,0,0.0,
+8a57c73e923a5e7ac0ce80cc3d8639859073973c,1,1,0,0,0.0,library/web_infrastructure/apache2_module,James Cammarata,Casey Fitzpatrick;
+3bead39c752fdea8922814a93df5bb66c0a852dd,0,2,0,0,0.0,
+8c4161d4a12849afd46dea7c63b540b0437e03c3,1,2,0,0,0.0,lib/ansible/inventory/vars_plugins/group_vars.py,Michael DeHaan,Christian Berendt;plugins/callbacks/mail.py,Michael DeHaan,Christian Berendt;
+66eddfd4916db578fd821d1375f6282d5afa95ce,1,2,0,0,0.0,lib/ansible/module_utils/openstack.py,Michael DeHaan,Monty Taylor;library/cloud/nova_compute,Michael DeHaan,Monty Taylor;
+0ae87cb725c8ea420df8f89956e5990bc6ba207d,0,1,0,0,0.0,
+5764015876ba1e2ce383ecd26f8a843c887e4e12,1,1,0,0,0.0,plugins/inventory/ec2.py,James Cammarata,Chris Church;
+aecd292f13ea5353aab398c43b228fcf1a02bb7c,1,1,0,0,0.0,library/cloud/ec2_vpc,James Cammarata,Paul Armstrong;
+fe892fccb156e4dbe2f907a79d8293eed6f18f35,1,1,0,0,0.0,lib/ansible/inventory/vars_plugins/group_vars.py,James Cammarata,Serge van Ginderachter;
+d8a7b49b590cc8bb0fc85b12e1861a25bbf86c31,1,2,0,0,0.0,lib/ansible/inventory/dir.py,James Cammarata,Serge van Ginderachter;test/units/TestInventory.py,James Cammarata,Serge van Ginderachter;
+1c318fa3bd662c66a35a076faa0331430b2b8c9e,0,2,0,0,0.0,
+48dbb79fbeace40aed8f24a0df23bac673508cf9,1,1,1,0,1.0,
+3c3c710a5873900e0782b0d273d278e1185ef2a5,1,1,1,0,1.0,
+d8bb116c1ad066d9d7a6c04fce2b6168aa5589c7,0,1,0,0,0.0,
+a9311a5dcb6223a8fc6565111bafdaa65cf57db2,0,1,0,0,0.0,
+39433949e0ba2157f3c5f16d2e4b314319213322,0,1,0,0,0.0,
+265d9adbb90094169569dded155fa36b43e22d24,0,1,0,0,0.0,
+c751168895e6678a7b92c9c2cef36cb0065f8d9a,0,1,0,0,0.0,
+9fe2bcd076fb8ca2290e8ef7c4d53290c44723ad,0,1,0,0,0.0,
+7f18387c5b5bbcb211521e3a9488f4208b616979,1,1,0,0,0.0,library/packaging/npm,Michael DeHaan,Drew Stokes;
+c308b98742b6e8dacb5c9139d13ea066ed72cb57,1,1,0,0,0.0,library/source_control/git,Michael DeHaan,Tom Berger;
+e79171cbfb6f4b735416821225f68cd45b05bfec,0,1,0,0,0.0,
+b4bbdb2438b65d8860baf345319c31f77f58cdce,0,1,0,0,0.0,
+8285ac5b315cfdc27e6b68e610e5c9bdb1411cb3,0,1,0,0,0.0,
+37efa1640fbf827e641bf772188210ab37ef59f2,0,1,0,0,0.0,
+19c92b3a421928c9fae6e7bd4b536fadf7850a43,0,1,0,0,0.0,
+9775872f831dd83c829ede774cf5a21b58e2e7fe,0,1,0,0,0.0,
+f2d9e064ec277680769a61a2da9b33fae92e2ddb,0,1,0,0,0.0,
+f6a02d9b2c79c8c7eadb287c83148303c316f5cb,0,1,0,0,0.0,
+c09e46517e93bbf4906728063cb9139fc5ae85e2,0,1,0,0,0.0,
+6c25e7829968b22eb8d556ba33974be56f1394a1,0,1,0,0,0.0,
+c7d97796d1dce4543c39f8504e2226578dc4fb8e,0,1,0,0,0.0,
+89c091d689e32d4b2075b9fe0277baa6306f5e1f,0,1,0,0,0.0,
+5d4980459ff02f604b0931a235209e744e08992f,0,1,0,0,0.0,
+7b6d5e7bbf38a44bd8a4616138a1b2d5b1dfc540,1,7,0,0,0.0,packaging/debian/changelog,James Cammarata,Richard C Isaacson;lib/ansible/__init__.py,James Cammarata,Richard C Isaacson;VERSION,James Cammarata,Richard C Isaacson;packaging/rpm/ansible.spec,James Cammarata,Richard C Isaacson;RELEASES.txt,James Cammarata,Richard C Isaacson;CHANGELOG.md,Richard Isaacson,Richard C Isaacson;docsite/rst/index.rst,James Cammarata,Richard C Isaacson;
+bb5da4c5f699621dcf0d7539f05f6111ad3594af,0,1,0,0,0.0,
+8a7c68dc18aafb20a311a5ff9a3c5d9d997f993b,0,2,0,0,0.0,
+6fe369fca0c92c11a2cc8f1883f7e13e1aed1e8d,0,1,0,0,0.0,
+87bf16930e51e08b0b0b1d14f727f47dc9a7d048,0,1,0,0,0.0,
+61d283e2ad58916d640b129cdd0b1ef866bcb332,0,3,0,0,0.0,
+442221927514661b6b935a731286f615ac50b90a,0,1,0,0,0.0,
+04b031756c2f9eef4a0564ac63a031f04ee3c1a6,0,1,0,0,0.0,
+91e55693249082b3b4dd09faddcea578603a57f2,0,1,0,0,0.0,
+33242cacf3c4b12381bf0f79f58c8d3227bd340d,0,2,0,0,0.0,
+7eadf7800903d773f821831d1d7735ff93bbe67c,0,1,0,0,0.0,
+a5c29b886eff0f20a01ddb3dae8eaf49ff3c51b9,1,1,0,0,0.0,library/cloud/cloudformation,jctanner,Petr Svoboda;
+f31cb7c6e874601d2246ab51787a04a80e990f42,0,1,0,0,0.0,
+f820e8e719350be90a8bcce9ab1869ea3efd9b52,0,1,0,0,0.0,
+288c33e2861684f7ce77ced740ec809ec28c537c,0,1,0,0,0.0,
+5eaaca68d10434cd7e13df5320ebcdfc31b9dde1,1,1,0,0,0.0,plugins/inventory/ec2.py,jctanner,Herby Gillot;
+898de833b06aae30b7f4a5a924b747aaefd11a02,0,1,0,0,0.0,
+6cdc99286c1c892d59197fc93e98c0e42ddbab35,0,1,0,0,0.0,
+c39daed422248830b6902e1931721a4654c027c6,0,2,0,0,0.0,
+6694b28d5189ffabe64730e4365ea4c09434c1d8,0,1,0,0,0.0,
+65178290e717d3f04979710a7c18164bcf969a35,0,1,0,0,0.0,
+912e3a7b0bc9722d510336a588a3dabb7de504af,1,1,0,0,0.0,library/utilities/accelerate,jctanner,James Cammarata;
+47b9cc63119c0a9b73d364150251364b45fd4b17,0,1,0,0,0.0,
+458f71b53c23ba6a235fb72e8dbb174214ed8182,2,1,1,0,1.0,
+3848e02959b1dcc77a84dc0c95f5d2a683505978,0,1,0,0,0.0,
+d05c61d1f07338b006c06ad42635c904a1c91e05,1,2,2,0,1.0,
+bb75050912eee7b59afa5c838103796886f0b049,0,1,0,0,0.0,
+a347bfa2bb6afa70167b8ff14d282c7231daef90,2,1,1,0,1.0,
+bc02e20503b1781ce232b9e4ada782bd52a5f3d7,0,1,0,0,0.0,
+c2988dfdb0396cab4f2863bbabbdb971d999932b,0,1,0,0,0.0,
+8f5c9aec47a61a2a44fcf020244aa12bc46197a0,0,1,0,0,0.0,
+727cee509cf3a7c568382792793ec0cb2acb80e6,0,1,0,0,0.0,
+faaa90ed033ad4aa3369104c08ad09b4a65f7893,1,1,1,0,1.0,
+dd7f7d55935140e52264dd0b9b6bbcff8cf1dc38,1,1,0,0,0.0,library/files/file,Michael DeHaan,Brian Coca;
+b4358d1300873fb8fcbdb9ca567c8883fdf4bd3f,1,1,0,0,0.0,library/packaging/apt_key,Michael DeHaan,Veeti Paananen;
+212350731500bbfd2d40d418912e99f0f940f561,1,1,0,0,0.0,library/network/get_url,Michael DeHaan,Joshua Lund;
+17cf833e0e9adeac64f5e2891d5c56587c3dfa5f,1,1,0,0,0.0,library/system/user,Michael DeHaan,Brian Coca;
+78fdedd4906da6b4a3747f213984b75552e37ed3,1,1,1,0,1.0,
+05a4513a03aed0d0957f46f1c9c1ad71b2a8e920,0,1,0,0,0.0,
+d1a59fe62b2cbfdecfd390fb9e411add380daabf,0,2,0,0,0.0,
+b8fdcff524491fa6614e803e5878319185681df9,0,2,0,0,0.0,
+7c6341718e05e3fca6ce125c96d2d159be0446f3,0,4,0,0,0.0,
+6f2a0c60f753362f3025ccfb6a4f322e27dbf2d7,1,1,0,0,0.0,lib/ansible/runner/__init__.py,Michael DeHaan,Stoned Elipot;
+3d8bb6c2e0a671c0b3bbc7fc9e2c82a53b9b7c76,0,1,0,0,0.0,
+7749b34546f02cd7b4b6b754139f1de8db339228,0,1,0,0,0.0,
+1366c663eb3f80bac54c2f4c255b6c70ef63346f,0,1,0,0,0.0,
+b739a5860a79a2b6ef5f62786bb79511803e57a9,1,1,0,0,0.0,library/lineinfile,Michael DeHaan,Michel Blanc;
+a01525bd30918f281271c41348685ca9e6d238a0,0,1,0,0,0.0,
+92fd1c65780405fb45a8d4f2f7ac99341f7b19e6,1,1,0,0,0.0,library/hg,Yeukhon Wong,Michael DeHaan;
+6f938c9f4c1c02df0b26c400b9224e8f553ffbee,0,1,0,0,0.0,
+c96f2c968e13d8f9b2c062cf0d55ee93780ff744,0,1,0,0,0.0,
+7e542d78a703ccbe2de87627f5e8cbf8c70c1058,0,1,0,0,0.0,
+6b0ef9fd26bdbd782280d23d5e7f2361176040a7,1,1,0,0,0.0,contrib/README.md,Michael DeHaan,Dag Wieers;
+110244d7b4c04f078df2d0db1b4cdb82eb737842,1,1,0,0,0.0,hacking/module_formatter.py,Marco Vito Moscaritolo,Dag Wieers;
+b0ac7e07b09da42b5d067fe67b0bacb723997cc6,1,1,0,0,0.0,library/supervisorctl,Michael DeHaan,Stephen Fromm;
+d0994cd169aef0d70f742c418eb8764b1bbe8a84,1,1,0,0,0.0,library/setup,Michael DeHaan,Timothy Appnel;
+63641da2255e3c4192ff9e3efd1cf82bdd90f396,0,1,0,0,0.0,
+211f1e69c33b3d8431bc670e5123138c53ff9bd6,1,1,0,0,0.0,lib/ansible/utils.py,Michael DeHaan,Dave Hatton;
+2b1b8d219ae51625d9acf86d44bb8d2b70037fc8,0,1,0,0,0.0,
+2a8d1f07d4f979c7a7bf1ba6855040d6c63a8fb5,0,1,0,0,0.0,
+0ac837b3cd615da455d6b9cf442628c25d469b3f,1,8,8,0,1.0,
+f09ec78fbd6f78753b75f2f3d0fa5a4d40004886,0,1,0,0,0.0,
+be32d3b00f6bcab848f7928812bed3a821e7ef7f,0,1,0,0,0.0,
+0dcbffe784a4d0440dff9aaf5a9717e87b297fae,0,1,0,0,0.0,
+49cca98f1e83273525f66b3cfa8cdc73aeea6f9f,0,1,0,0,0.0,
+c00699d0ef0f960b670cc07e75245fcecbfed8d2,1,3,3,0,1.0,
+957867e088c4ab2658675d9cb654505981caec84,0,1,0,0,0.0,
+0675f2511b7c5868014ecf43d844a984e9819747,0,4,0,0,0.0,
+4c75b7f3ade70d0b844599399ca84190fa5bdcb4,0,3,0,0,0.0,
+ed97125025103aaca17df44abc45c8d3aa21ef02,2,1,1,0,1.0,

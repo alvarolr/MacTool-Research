@@ -1,0 +1,12 @@
+MACOS:
+
+while read repo; do
+  git clone "$repo"
+done < repos.txt
+
+
+WINDOWS:
+
+Get-Content repos.txt | ForEach-Object {
+    git clone $_
+}
