@@ -1,0 +1,6 @@
+https://github.com/dbeaver/dbeaver.git
+https://github.com/apache/druid.git
+https://github.com/jenkinsci/jenkins.git
+https://github.com/pinpoint-apm/pinpoint.git
+https://github.com/realm/realm-java.git
+https://github.com/ReactiveX/RxJava.git
